@@ -41,7 +41,7 @@ class _StrandsWidgetState extends State<StrandsWidget> {
 
   bool _showQrCode = false;
   bool _showAllWords = false;
-  bool _showWordBank = true;
+  bool _showWordBank = false;
   bool _needToRegenerateBoard = false;
 
   bool _exportQrWithAnswersEnabled = false;
