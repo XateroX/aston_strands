@@ -97,7 +97,7 @@ class _StrandsWidgetState extends State<StrandsWidget> {
       setState(() {
         _showQrCode = false;
         _showAllWords = false;
-        _showWordBank = true;
+        _showWordBank = false;
         selectedLocations.clear();
         foundWords.clear();
         RANDOM_SEED = seed;
